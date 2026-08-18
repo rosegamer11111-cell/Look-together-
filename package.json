@@ -1,0 +1,15 @@
+{
+  "name": "watch-together-prototype",
+  "version": "1.0.0",
+  "description": "Leader-controlled watch-together prototype with WhatsApp invite and basic WebRTC.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "http": "0.0.1-security",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.0"
+  }
+}

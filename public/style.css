@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background:#f6f7fb; color:#111; margin:0; padding:0; }
+.container { max-width:1000px; margin:20px auto; padding:16px; background:white; border-radius:8px; box-shadow:0 6px 20px rgba(20,20,50,0.08); }
+header { display:flex; justify-content:space-between; align-items:center; }
+.player { margin-top:12px; }
+.controls { margin-top:8px; display:flex; gap:8px; }
+.controls input { flex:1; padding:8px; }
+.call { margin-top:20px; }
+#localContainer, #remotes { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+video { background: black; }
+.log { margin-top:12px; background:#111; color:#0f0; padding:8px; height:120px; overflow:auto; border-radius:4px; }
+button { padding:8px 12px; cursor:pointer; }

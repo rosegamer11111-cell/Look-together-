@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Watch Together - Prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Watch Together (Prototype)</h1>
+      <div id="roomInfo"></div>
+    </header>
+
+    <main>
+      <section class="player">
+        <video id="video" controls crossorigin="anonymous" width="720" controlsList="nodownload"></video>
+        <div class="controls">
+          <input id="videoUrl" placeholder="Public MP4 URL (everyone must be able to access it)" />
+          <button id="setVideoBtn">Set Video (leader)</button>
+          <button id="becomeLeaderBtn">Become Leader</button>
+        </div>
+        <div class="share">
+          <button id="whatsappShare">Invite via WhatsApp</button>
+        </div>
+      </section>
+
+      <section class="call">
+        <h2>Call</h2>
+        <div id="localContainer">
+          <video id="localVideo" autoplay muted playsinline></video>
+        </div>
+        <div id="remotes"></div>
+        <div class="call-controls">
+          <button id="startCallBtn">Start/Enable Camera & Mic</button>
+        </div>
+      </section>
+
+      <section class="log">
+        <h3>Logs</h3>
+        <pre id="log"></pre>
+      </section>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>
